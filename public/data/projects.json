@@ -580,5 +580,22 @@
     ],
     "category": "学习资源",
     "createdAt": "2026-04-30T02:42:00.000Z"
+  },
+  {
+    "id": "ceo-monitor-site",
+    "title": "CEO 公开信息监测站",
+    "description": "追踪 22 家美国互联网、AI 基础设施与半导体企业 CEO 的公开言论、财报电话会、致股东信与重大公告，每日更新，可按公司筛选与历史归档浏览",
+    "url": "https://yangqingtaobeijing.github.io/ceo-monitor-site/#/",
+    "sourceUrl": "https://github.com/yangqingtaobeijing/ceo-monitor-site",
+    "tags": [
+      "美股研究",
+      "CEO",
+      "公开信息",
+      "监测",
+      "AI",
+      "半导体"
+    ],
+    "category": "美股研究",
+    "createdAt": "2026-12-27T13:27:56.000Z"
   }
 ]
