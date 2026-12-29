@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>待读书库 · 个人书目图书馆</title>
+<meta name="description" content="社会学、经济学、近代史、逻辑思维与认知提升五张书单的去重书目库，含豆瓣评分、内容简介与分类筛选。">
+<script async src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-analytics@latest/lib/analytics.global.js"></script>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="./">
+      <span class="brand-mark" aria-hidden="true">書</span>
+      <span class="brand-text">
+        <span class="brand-title">待读书库</span>
+        <span class="brand-sub">五张书单 · 去重整理 · 豆瓣评分</span>
+      </span>
+    </a>
+    <form class="search" id="search-form" role="search">
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 21l-4.35-4.35M17 10.5a6.5 6.5 0 11-13 0 6.5 6.5 0 0113 0z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <input id="search-input" type="search" placeholder="搜索书名、作者、标签或简介…" autocomplete="off">
+      <button type="button" class="search-clear" id="search-clear" aria-label="清空搜索">×</button>
+    </form>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="stats" id="stats"></div>
+    <div class="dist" id="dist" aria-label="各领域书目数量"></div>
+  </div>
+</section>
+
+<div class="wrap layout">
+  <aside class="filters" id="filters" aria-label="筛选条件">
+    <div class="filters-head">
+      <h2>筛选</h2>
+      <button type="button" class="link-btn" id="reset-filters">全部清除</button>
+      <button type="button" class="filters-toggle" id="filters-toggle" aria-expanded="false">筛选</button>
+    </div>
+    <div class="filters-body" id="filters-body"></div>
+  </aside>
+
+  <main class="content">
+    <div class="toolbar">
+      <p class="result-count" id="result-count"></p>
+      <div class="toolbar-right">
+        <label class="sort-label" for="sort-select">排序</label>
+        <select id="sort-select">
+          <option value="list">按书单顺序</option>
+          <option value="rating">豆瓣评分从高到低</option>
+          <option value="count">评价人数从多到少</option>
+          <option value="readability">按易读性（好读优先）</option>
+          <option value="title">按书名</option>
+        </select>
+        <div class="view-toggle" role="group" aria-label="视图">
+          <button type="button" data-view="grid" class="active" aria-label="卡片视图">▦</button>
+          <button type="button" data-view="list" aria-label="列表视图">☰</button>
+        </div>
+      </div>
+    </div>
+    <div class="active-filters" id="active-filters"></div>
+    <div class="books grid" id="books"></div>
+    <div class="empty" id="empty" hidden>
+      <p class="empty-title">没有匹配的书</p>
+      <p class="empty-hint">试试放宽评分或易读性条件，或清除搜索词。</p>
+    </div>
+  </main>
+</div>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>书目来自个人整理的 5 张书单（社会学 / 经济学 / 近代史 / 逻辑思维 / 认知提升基础），跨单重复已合并并保留全部来源书单。</p>
+    <p>豆瓣评分与内容简介为整理时点的联网核实结果，仅供参考；标有「待核实」的条目请以原书为准。</p>
+  </div>
+</footer>
+
+<div class="modal" id="modal" hidden>
+  <div class="modal-backdrop" id="modal-backdrop"></div>
+  <article class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modal-title" id="modal-panel"></article>
+</div>
+
+<script src="data/books.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
