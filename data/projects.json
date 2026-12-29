@@ -860,14 +860,14 @@
     "id": "to-read-library",
     "title": "个人待读书库",
     "description": "5 张书单去重整理 91 种书，含豆瓣评分、内容简介、领域/评分/易读性筛选与详细梗概",
-    "url": "https://yangqingtaobeijing.github.io/my-site/vibe-coding/reading-library/",
+    "url": "https://yangqingtaobeijing.github.io/my-site/learning-resources/reading-library/",
     "sourceUrl": "https://github.com/yangqingtaobeijing/to-read-library",
     "tags": [
       "书单",
       "豆瓣评分",
       "静态站点"
     ],
-    "category": "Vibe Coding",
+    "category": "学习资源",
     "createdAt": "2026-12-29T12:20:00.000Z"
   }
 ]
